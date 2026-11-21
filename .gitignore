@@ -3,6 +3,7 @@
 __pycache__/
 *.py[cod]
 .venv/
+venv/
 
-# Keep the converted game audio, but ignore the raw uploaded media.
+# Keep converted audio used by the notebook, but ignore raw uploaded media.
 *.webm
